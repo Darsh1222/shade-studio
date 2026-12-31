@@ -1,0 +1,4 @@
+let index;
+export function identifyProduct(text){const s=String(text).toLowerCase();if(/eaze[\s_-]*drop/.test(s)&&!/stick|blur[\s+_-]*smooth/.test(s)&&(/fenty/.test(s)||/lightweight[\s_-]*blurring[\s_-]*skin[\s_-]*tint/.test(s)))return'fenty-eaze-drop-liquid';return null;}
+export async function getProductContext(text){if(!identifyProduct(text))return null;if(!index)index=fetch('product-context.json?v=12').then(r=>{if(!r.ok)throw Error('Product information unavailable');return r.json()}).catch(e=>{index=null;throw e});return index;}
+export function attachProductMetadata(s,context){if(!context)return null;const match=String(s.name).trim().match(/^(?:shade\s*|fenty\s*)?(\d{1,2})$/i);if(!match||s.generatedName)return null;const metadata=context.shades[match[1]];return metadata?{...metadata,product_context:context.name}:null;}

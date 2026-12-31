@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+.dev.vars
+.sites-runtime/
+node_modules/
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+training/private-data/
+training/candidate-results/

@@ -1,0 +1,15 @@
+{
+  "name": "shade-studio",
+  "version": "0.12.0",
+  "private": true,
+  "type": "module",
+  "description": "On-device makeup shade comparison and experimental color analysis",
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "build:reference-model": "node scripts/build-local-model.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

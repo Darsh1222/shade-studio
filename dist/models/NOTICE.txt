@@ -1,0 +1,27 @@
+Experimental undertone model
+Source: https://huggingface.co/Salvatore7262/undertone-detector
+Revision: c37547948f62467daa341867fa0e6563876d064f
+Author/uploader: Salvatore7262
+License declaration: MIT in repository README metadata (no full LICENSE file supplied by uploader).
+Weights are unmodified. Application preprocessing differs from the supplied demo: skin-only crop and brightness stability probes.
+Training-data provenance, consent, evaluation and olive labels are undocumented. No production accuracy claim is made.
+The uploader's MIT declaration does not independently verify rights in underlying training images. Audit before commercial release.
+
+MIT License
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+TensorFlow.js TFLite runtime helper JS/WASM files are self-hosted from @tensorflow/tfjs-tflite 0.0.1-alpha.10 (Apache-2.0). Source: https://github.com/tensorflow/tfjs/tree/master/tfjs-tflite

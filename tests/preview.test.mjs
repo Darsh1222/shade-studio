@@ -1,0 +1,3 @@
+import assert from 'node:assert/strict';import {lab,labToRgb,deltaE} from '../dist/color.js';import {tintPixel} from '../dist/tryon.js';
+for(const color of [[0,0,0],[255,255,255],[202,148,117],[45,30,22]])assert.deepEqual(labToRgb(lab(color)),color);
+const original=[202,148,117],base=lab(original),shade=lab([238,198,160]);assert.deepEqual(tintPixel(original,base,shade,0),original);assert.deepEqual(tintPixel(original,base,shade,1),[238,198,160]);assert(deltaE(lab(tintPixel(original,base,shade,.5)),shade)<deltaE(base,shade));console.log('Passed: color round trips, zero coverage identity, full color shift, intermediate tint.');
